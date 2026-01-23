@@ -1,10 +1,17 @@
-👋 Hi there, I'm Shreya Gade, a data enthusiast who loves finding cool stuff in numbers. I've got a good grasp on data science and analysis, using different tools and languages to explore, change, and show data on various platforms.
+👋 Hi there, I'm Shreya Gade, I’m a data enthusiast passionate about uncovering meaningful insights from data. I enjoy working with numbers, building data-driven solutions, and leveraging modern analytics and cloud tools to solve real-world problems.
 
-🌱 Constantly Evolving: Currently advancing proficiency in data science and data analyst tools like SQL, PowerBI, Python, and Excel. Focused on refining skills in data manipulation, visualization, and analysis to facilitate informed decision-making. Dedicated to utilizing these tools to deliver valuable insights and solutions.
+🌱 Constantly Evolving: Currently strengthening my expertise in data analytics and Cloud Operations Analyst, with hands-on experience in tools such as SQL, Google Cloud Platform, Power BI, Python, and Excel. I focus on improving skills in data cleaning, transformation, visualization, and analysis to support informed and impactful decision-making.
 
-🛠 Technological Proficiency: • Languages: Proficient in Python (pandas), SQL (MySQL, PostgreSQL, DDL, DCL, DML), HTML, CSS.          
-• Tools: Skilled in using Git, Power BI, Tableau, GitHub, Jenkins, Excel.   • Big Data Ecosystem: Experienced with Docker • Other Skills: Web Development, Data Analysis, Data Science.
+🛠 Technological Proficiency: 
 
-📈 Project Portfolio: My projects cover various technologies, demonstrating my proficiency in understanding and analyzing data effectively. Each project reflects my dedication to delivering high-quality work and continually striving for excellence in every task I undertake.
+• Languages: Proficient in Python (pandas), SQL (MySQL, PostgreSQL, DDL, DCL, DML).          
 
-🔍 Let's Network: Explore my profile to uncover the projects I've led and their significant outcomes. If you're keen on discussing data analysis, potential partnerships, or exchanging ideas, please don't hesitate to reach out. I'm eager to connect with you professionally!
+• Tools: Skilled in using Git, Power BI, Tableau, GitHub, Excel.  
+
+• Cloud: Google Cloud Platform (GCP), BigQuery, Cloud Automation. 
+
+• Other Skills: Cloud Analyst, Data Analysis, Data Science, Data Quality Monitoring.
+
+📈 Project Portfolio: My projects span data analytics, cloud-based solutions, and automation, showcasing my ability to analyze data, design scalable workflows, and implement monitoring and alerting mechanisms. Each project reflects my commitment to quality, reliability, and continuous improvement, with a strong focus on real-world use cases.
+
+🔍 Let's Network: Explore my repositories to see the projects I’ve built and the outcomes they deliver. If you’re interested in data analytics, cloud projects, collaboration opportunities, or knowledge sharing, feel free to reach out — I’m always open to professional connections and meaningful discussions.
