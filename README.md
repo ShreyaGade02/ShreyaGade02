@@ -1,17 +1,22 @@
-👋 Hi there, I'm Shreya Gade, I’m a data enthusiast passionate about uncovering meaningful insights from data. I enjoy working with numbers, building data-driven solutions, and leveraging modern analytics and cloud tools to solve real-world problems.
+👋 Hi, I'm **Shreya Gade**, a technology professional interested in Salesforce CRM, Talent Acquisition, and business process optimization. I enjoy exploring technology-driven solutions that streamline workflows, improve data management, and enhance operational efficiency.
 
-🌱 Constantly Evolving: Currently strengthening my expertise in data analytics and Cloud Operations Analyst, with hands-on experience in tools such as SQL, Google Cloud Platform, Power BI, Python, and Excel. I focus on improving skills in data cleaning, transformation, visualization, and analysis to support informed and impactful decision-making.
+🌱 **Currently Learning:** Salesforce CRM Administration, workflow automation, CRM data management, and recruitment operations. I'm continuously developing my skills in CRM configuration, process coordination, stakeholder communication, and business productivity tools.
 
-🛠 Technological Proficiency: 
+🛠️ **Technical Skills**
 
-• Languages: Proficient in Python (pandas), SQL (MySQL, PostgreSQL, DDL, DCL, DML).          
+- **CRM:** Salesforce CRM, Leads, Contacts, Opportunities, Tasks
+- **Automation:** Salesforce Flow Builder, Record-Triggered Flows, Lead Scoring, Automated Follow-Ups
+- **Talent Acquisition:** Recruitment Coordination, Candidate Tracking, Stakeholder Communication, Process Documentation
+- **Data & Analytics:** SQL, BigQuery, Excel, Power BI
+- **Cloud:** Google Cloud Platform (GCP), Cloud Fundamentals
+- **Tools:** Git, GitHub, Jira, Confluence, Microsoft Office
 
-• Tools: Skilled in using Git, Power BI, Tableau, GitHub, Excel.  
+📂 **Projects & Practical Experience**
 
-• Cloud: Google Cloud Platform (GCP), BigQuery, Cloud Automation. 
+My projects showcase hands-on Salesforce CRM configuration, lead management, workflow automation, and process improvement. I’m interested in applying technology to recruitment workflows, candidate relationship management, and business operations to create more organized and efficient processes.
 
-• Other Skills: Cloud Analyst, Data Analysis, Data Science, Data Quality Monitoring.
+🎯 **Career Interests:** Salesforce CRM Administration, Talent Acquisition, Recruitment Operations, CRM Operations, and Business Process Optimization.
 
-📈 Project Portfolio: My projects span data analytics, cloud-based solutions, and automation, showcasing my ability to analyze data, design scalable workflows, and implement monitoring and alerting mechanisms. Each project reflects my commitment to quality, reliability, and continuous improvement, with a strong focus on real-world use cases.
+🤝 **Let's Connect!**
 
-🔍 Let's Network: Explore my repositories to see the projects I’ve built and the outcomes they deliver. If you’re interested in data analytics, cloud projects, collaboration opportunities, or knowledge sharing, feel free to reach out — I’m always open to professional connections and meaningful discussions.
+Explore my repositories to learn about my projects and practical implementations. I'm open to connecting with professionals interested in Salesforce CRM, talent acquisition, recruitment technology, and business process improvement.
